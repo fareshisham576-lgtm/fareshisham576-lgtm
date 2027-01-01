@@ -8,11 +8,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00D4FF&center=true&vCenter=true&width=750&height=55&lines=Turning+raw+data+into+decisions%2C+one+pipeline+at+a+time.;Data+Engineer+%7C+Microsoft+DEPI+Track+%7C+NTI+Alumni;Python+%7C+SQL+%7C+SSIS+%7C+Power+BI+%7C+Docker+%7C+MongoDB;C%2B%2B+Competitive+Programmer+%7C+Machine+Learning+Enthusiast" alt="Typing SVG" />
 </p>
 
-<!-- Social Links -->
+<!-- Social Icons -->
 <p align="center">
-  <a href="https://fareshisham576-lgtm.github.io/My-Portfolio/" target="_blank"><b>🌐 Portfolio</b></a> •
-  <a href="https://www.linkedin.com/in/fares-hisham-a862a1375" target="_blank"><b>💼 LinkedIn</b></a> •
-  <a href="mailto:fareshisham576@gmail.com" target="_blank"><b>✉️ Gmail</b></a>
+  <a href="https://fareshisham576-lgtm.github.io/My-Portfolio/" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/domain.png" width="42" height="42" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/fares-hisham-a862a1375" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="42" height="42" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:fareshisham576@gmail.com" target="_blank">
+    <img src="https://skillicons.dev/icons?i=gmail" width="42" height="42" alt="Gmail" />
+  </a>
 </p>
 
 ---

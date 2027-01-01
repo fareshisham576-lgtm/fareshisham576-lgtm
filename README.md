@@ -100,8 +100,9 @@
 ---
 
 <!-- Bottom Animated Quote -->
+<!-- Bottom Animated Quote -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=00FFAA&center=true&vCenter=true&width=850&height=60&lines=%F0%9F%9A%80+The+goal+is+to+turn+data+into+information%2C;%F0%9F%92%A1+and+information+into+insight." alt="Bottom Typing Quote" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=00D4FF&center=true&vCenter=true&width=850&height=60&lines=%F0%9F%9A%80+The+goal+is+to+turn+data+into+information%2C;%F0%9F%92%A1+and+information+into+insight." alt="Bottom Typing Quote" />
 </p>
 
 <!-- Footer Wave -->

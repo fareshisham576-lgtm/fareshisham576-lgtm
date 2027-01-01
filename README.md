@@ -72,7 +72,8 @@
 </p>
 
 <p align="center">
-  <b>Data & BI Tools:</b> `SQL Server` • `SSIS` • `Power BI` • `Tableau` • `Excel` • `Pandas` • `NumPy` • `Plotly` • `Hadoop HDFS` • `Jupyter`
+  <b>Data & BI Tools:</b>
+  <code>SQL Server</code> • <code>SSIS</code> • <code>Power BI</code> • <code>Tableau</code> • <code>Excel</code> • <code>Pandas</code> • <code>NumPy</code> • <code>Plotly</code> • <code>Hadoop HDFS</code> • <code>Jupyter</code>
 </p>
 
 ---
@@ -80,8 +81,8 @@
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fareshisham576-lgtm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&icon_color=00D4FF&text_color=e2e8f0" alt="Fares Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fareshisham576-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&text_color=e2e8f0" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=fareshisham576-lgtm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&icon_color=00D4FF&text_color=e2e8f0" alt="Fares Stats" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=fareshisham576-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&text_color=e2e8f0" alt="Top Languages" />
 </p>
 
 <p align="center">

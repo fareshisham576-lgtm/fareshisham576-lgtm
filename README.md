@@ -1,24 +1,18 @@
-<!-- Header Banner with Animated Wave -->
+<!-- Header Banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:061326,50:0a2540,100:00d4ff&height=200&section=header&text=Fares%20Hesham&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Data%20Analyst%20%7C%20Competitive%20Programmer&descAlignY=58&descSize=18&descColor=38bdf8" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00D4FF&center=true&vCenter=true&width=750&height=55&lines=Turning+raw+data+into+decisions%2C+one+pipeline+at+a+time.;Data+Engineer+%7C+Microsoft+DEPI+Track+%7C+NTI+Alumni;Python+%7C+SQL+%7C+SSIS+%7C+Power+BI+%7C+Docker+%7C+MongoDB;C%2B%2B+Competitive+Programmer+%7C+Machine+Learning+Enthusiast;Building+scalable+ETL+pipelines+%26+insightful+dashboards.;Always+learning%2C+building%2C+and+optimizing!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00D4FF&center=true&vCenter=true&width=750&height=55&lines=Turning+raw+data+into+decisions%2C+one+pipeline+at+a+time.;Data+Engineer+%7C+Microsoft+DEPI+Track+%7C+NTI+Alumni;Python+%7C+SQL+%7C+SSIS+%7C+Power+BI+%7C+Docker+%7C+MongoDB;C%2B%2B+Competitive+Programmer+%7C+Machine+Learning+Enthusiast" alt="Typing SVG" />
 </p>
 
-<!-- Social Badges -->
+<!-- Social Links -->
 <p align="center">
-  <a href="https://fareshisham576-lgtm.github.io/My-Portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-061326?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/fares-hisham-a862a1375" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:fareshisham576@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="https://fareshisham576-lgtm.github.io/My-Portfolio/" target="_blank"><b>🌐 Portfolio</b></a> •
+  <a href="https://www.linkedin.com/in/fares-hisham-a862a1375" target="_blank"><b>💼 LinkedIn</b></a> •
+  <a href="mailto:fareshisham576@gmail.com" target="_blank"><b>✉️ Gmail</b></a>
 </p>
 
 ---
@@ -26,9 +20,9 @@
 ## 👨‍💻 About Me
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-061326?style=flat-square&logo=googlemaps&logoColor=00D4FF" alt="Location" />
-  <img src="https://img.shields.io/badge/GPA-3.8%20%2F%204.00-061326?style=flat-square&logo=academia&logoColor=F2C811" alt="GPA" />
-  <img src="https://img.shields.io/badge/Status-Open%20for%20Opportunities-061326?style=flat-square&logo=statuspal&logoColor=00FFAA" alt="Status" />
+  <img src="https://img.shields.io/badge/Location-Alexandria%2C%20Egypt-061326?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/GPA-3.8%20%2F%204.00-061326?style=for-the-badge" alt="GPA" />
+  <img src="https://img.shields.io/badge/Status-Open%20for%20Opportunities-00AA77?style=for-the-badge" alt="Status" />
 </p>
 
 > **Hey there!** I'm **Fares Hesham**, a 3rd-year **Computers & Data Science** student at **Alexandria University** (2024–2028) passionate about turning chaotic raw data into clean pipelines, reliable data warehouses, and actionable insights.
@@ -74,41 +68,11 @@
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <b>💻 Languages & Problem Solving</b><br/><br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,mongodb,docker,aws,azure,git,github,linux,pycharm,sklearn" alt="Tech Stack" />
 </p>
 
 <p align="center">
-  <b>🗄️ Data Engineering & Databases</b><br/><br/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/SSIS-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="SSIS" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Hadoop_HDFS-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop HDFS" />
-  <img src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Cloud" />
-</p>
-
-<p align="center">
-  <b>📊 Data Analysis, BI & Machine Learning</b><br/><br/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-</p>
-
-<p align="center">
-  <b>🧰 Developer Tools</b><br/><br/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Linux_Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <b>Data & BI Tools:</b> `SQL Server` • `SSIS` • `Power BI` • `Tableau` • `Excel` • `Pandas` • `NumPy` • `Plotly` • `Hadoop HDFS` • `Jupyter`
 </p>
 
 ---
@@ -116,12 +80,12 @@
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fareshisham576-lgtm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&icon_color=00D4FF&text_color=e2e8f0&count_private=true" alt="Fares Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fareshisham576-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&text_color=e2e8f0" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=fareshisham576-lgtm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&icon_color=00D4FF&text_color=e2e8f0" alt="Fares Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fareshisham576-lgtm&layout=compact&theme=tokyonight&hide_border=true&bg_color=061326&title_color=00D4FF&text_color=e2e8f0" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fareshisham576-lgtm&theme=tokyonight&hide_border=true&background=061326&stroke=00D4FF&ring=00D4FF&fire=F2C811&currStreakLabel=00D4FF" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=fareshisham576-lgtm&theme=tokyonight&hide_border=true&background=061326&stroke=00D4FF&ring=00D4FF&fire=F2C811&currStreakLabel=00D4FF" alt="GitHub Streak" />
 </p>
 
 ---
